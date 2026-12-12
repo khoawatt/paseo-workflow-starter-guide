@@ -1,6 +1,6 @@
 # Paseo Workflow Starter Guide
 
-Small static website that teaches a new developer how to start using `paseo-workflow`.
+A small static website that teaches new developers how to start using `paseo-workflow`.
 
 - Only HTML, CSS, and vanilla JavaScript. No build, no dependencies.
 - Files: `index.html`, `styles.css`, `app.js`.
