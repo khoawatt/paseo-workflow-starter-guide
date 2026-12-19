@@ -2,7 +2,7 @@
 
 A small static website that teaches new developers how to start using `paseo-workflow`.
 
-- Built with only HTML, CSS, and vanilla JavaScript. No build step or dependencies required.
+- Built with only HTML, CSS, and vanilla JavaScript. No build step or dependencies are required.
 - Files: `index.html`, `styles.css`, `app.js`.
 - Open locally: run `python3 -m http.server 8000`, then visit <http://localhost:8000>.
 - Source of truth: https://github.com/khoawatt/paseo-workflow (README, AGENTS.md, docs/SETUP.md, docs/CONFIGURATION.md, docs/VALIDATION.md, docs/TROUBLESHOOTING.md, docs/OPENCODE_COMPATIBILITY.md, Bootstrap V1 spec).
