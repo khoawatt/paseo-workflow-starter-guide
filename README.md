@@ -7,4 +7,4 @@ A small static website that teaches new developers how to start using `paseo-wor
 - Open locally: run `python3 -m http.server 8000`, then visit <http://localhost:8000>.
 - Source of truth: https://github.com/khoawatt/paseo-workflow (README, `AGENTS.md`, `docs/SETUP.md`, `docs/CONFIGURATION.md`, `docs/VALIDATION.md`, `docs/TROUBLESHOOTING.md`, `docs/OPENCODE_COMPATIBILITY.md`, and Bootstrap V1 spec).
 - The upstream bootstrap is implemented and shipped (`install.sh`, `verify.sh`, `tests/test.sh`, `install-project.sh`). This guide documents that shipped flow but does not itself constitute operational validation.
-- Full validation gate: Preflight + smoke A–G, bootstrap regression suite (`bash tests/test.sh`), live idempotency, and secret-safety checks — all passing with observable evidence.
+- Full validation gate: Preflight and smoke tests A–G, the bootstrap regression suite (`bash tests/test.sh`), live idempotency, and secret-safety checks — all passing with observable evidence.
