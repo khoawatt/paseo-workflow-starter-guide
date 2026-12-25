@@ -1,0 +1,28 @@
+name: Daily automated activity
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daily-automated-activity
+  cancel-in-progress: false
+jobs:
+  activity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update activity marker
+        shell: bash
+        run: |
+          if [[ -f activity.txt ]] && [[ "$(cat activity.txt)" == "." ]]; then
+            printf ',\n' > activity.txt
+          else
+            printf '.\n' > activity.txt
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add activity.txt
+          git commit -m 'chore: automated daily activity'
+          git push
